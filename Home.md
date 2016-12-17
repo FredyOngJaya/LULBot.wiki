@@ -9,11 +9,11 @@ dota2 bot folder : steam/steamapps/common/dota 2 beta/game/dota/scripts/vscripts
 How to use:
 Long proc
 1. open dota
-2. Create local lobby
-3. Lobby setting > Edit
-4. Bots setting > Fill empty slots with bots
-5. Change bot type (radiant bot / dire bot) to local dev script
-6. Start game GLHF
+1. Create local lobby
+1. Lobby setting > Edit
+1. Bots setting > Fill empty slots with bots
+1. Change bot type (radiant bot / dire bot) to local dev script
+1. Start game GLHF
 
 or
 
