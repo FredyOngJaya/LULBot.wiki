@@ -8,6 +8,7 @@ dota2 bot folder : steam/steamapps/common/dota 2 beta/game/dota/scripts/vscripts
 
 How to use:
 Long proc
+
 1. open dota
 1. Create local lobby
 1. Lobby setting > Edit
@@ -18,6 +19,7 @@ Long proc
 or
 
 Short proc
+
 1. Practice with bot*
 
 * not tested properly
