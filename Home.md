@@ -3,10 +3,13 @@
 ### Quick Start
 
 Where to move:
+
 copy to dota2 bot folder, use symlinks or script copy
+
 dota2 bot folder : steam/steamapps/common/dota 2 beta/game/dota/scripts/vscripts/bots
 
 How to use:
+
 Long proc
 
 1. open dota
