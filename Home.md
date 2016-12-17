@@ -4,7 +4,7 @@
 
 Where to move:
 
-* copy to dota2 bot folder, use symlinks or script copy
+* copy to dota2 bot folder, use symlinks or script for copy to bot folder
 * dota2 bot folder : steam/steamapps/common/dota 2 beta/game/dota/scripts/vscripts/bots
 
 How to use:
