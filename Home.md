@@ -11,7 +11,7 @@ How to use:
 
 Long proc
 
-1. open dota
+1. Open dota
 1. Create local lobby
 1. Lobby setting > Edit
 1. Bots setting > Fill empty slots with bots
@@ -23,3 +23,5 @@ or
 Short proc
 
 1. Practice with bot (not tested properly)
+
+For more information, check console
