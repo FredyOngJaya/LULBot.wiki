@@ -26,3 +26,7 @@ Short proc
 1. Practice with bot (not tested properly)
 
 For more information, check console
+
+Note:
+
+Some bots cant either buy item or level skills because there is no default bot script for them.
